@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lago Mar Prestige · Casas de lujo en alquiler y venta</title>
+<meta name="description" content="Casas de lujo frente al lago en Lago Mar El Peñón. Alquiler vacacional y venta de propiedades exclusivas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+
+<!-- ===== BARRA DE NAVEGACIÓN ===== -->
+<header class="navbar">
+  <div class="container">
+    <a href="index.html" class="brand">
+      <span class="brand-mark">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/></svg>
+      </span>
+      <span>LAGO MAR<br><small>PRESTIGE</small></span>
+    </a>
+    <nav class="nav-links">
+      <a href="index.html">Inicio</a>
+      <a href="alquiler.html">Alquiler</a>
+      <a href="venta.html">Venta</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+    <div class="nav-right">
+      <span class="lang-switch">ES / EN</span>
+      <a class="btn btn-gold" id="whatsapp-nav-cta" target="_blank" rel="noopener" href="contacto.html">Publicar propiedad</a>
+      <button class="nav-toggle" aria-label="Abrir menú"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero">
+  <div class="container hero-inner">
+    <p class="eyebrow">Casas de vacaciones ejecutivas &amp; bienes raíces de lujo</p>
+    <h1>Descubre tu escape exclusivo en <em>Lago Mar El Peñón</em></h1>
+    <p class="lead">Villas privadas frente al agua, disponibles para alquiler vacacional o compra directa. Cada casa, seleccionada por su vista, su privacidad y su nivel de detalle.</p>
+  </div>
+
+  <div class="container">
+    <form class="search-bar" id="hero-search-form">
+      <div class="search-field">
+        <label for="hero-location">Ubicación</label>
+        <input id="hero-location" type="text" value="Lago Mar El Peñón" readonly>
+      </div>
+      <div class="search-field">
+        <label for="hero-search-mode">Estoy buscando</label>
+        <select id="hero-search-mode">
+          <option value="alquiler">Alquilar por temporada</option>
+          <option value="venta">Comprar una casa</option>
+        </select>
+      </div>
+      <div class="search-field">
+        <label for="hero-guests">Huéspedes</label>
+        <select id="hero-guests">
+          <option>2 huéspedes</option>
+          <option>4 huéspedes</option>
+          <option>6+ huéspedes</option>
+        </select>
+      </div>
+      <button type="submit" class="btn btn-gold">Buscar</button>
+    </form>
+  </div>
+</section>
+
+<!-- ===== PROPIEDADES DESTACADAS + PANEL DE ESTILO DE VIDA ===== -->
+<section class="section">
+  <div class="container">
+    <div class="featured-layout">
+      <div>
+        <div class="section-heading">
+          <p class="eyebrow">Selección de la casa</p>
+          <h2>Propiedades destacadas</h2>
+          <svg class="underline-motif" viewBox="0 0 86 14"><path d="M2 10 L18 4 L34 11 L50 3 L66 10 L84 5"/></svg>
+        </div>
+        <div class="property-grid" id="featured-grid">
+          <!-- Las tarjetas se generan con JavaScript desde js/properties.js -->
+        </div>
+      </div>
+
+      <aside class="lifestyle-panel">
+        <div class="panel-head">
+          <p class="eyebrow">La comunidad</p>
+          <h3>Estilo de vida en Lago Mar El Peñón</h3>
+        </div>
+        <ul class="lifestyle-stats">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 6l4-3 4 3 4-3 4 3 4-3"/><path d="M2 18l4-3 4 3 4-3 4 3 4-3"/></svg>Acceso al lago</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2v14"/><path d="M6 8h12"/><path d="M2 22c2-2 4-2 5 0s3 2 5 0 4-2 5 0 3 2 5 0"/></svg>Muelles privados</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 18l5-8 4 5 3-4 6 7"/></svg>Vistas de montaña</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l8 3v6c0 5-3.5 8.5-8 9-4.5-.5-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg>Seguridad 24/7</li>
+        </ul>
+        <div class="lifestyle-photo">
+          <div class="photo-placeholder v2">
+            <svg viewBox="0 0 200 120" fill="none" stroke="currentColor" stroke-width="2"><path d="M0 90 L35 55 L60 82 L95 40 L130 82 L160 58 L200 90" stroke-opacity=".9"/><path d="M0 100h200" stroke-opacity=".5"/></svg>
+          </div>
+        </div>
+        <div class="lifestyle-cta">
+          <p class="eyebrow">Vive la experiencia</p>
+          <h4>Cada casa, una vista distinta del lago</h4>
+          <a class="btn btn-outline btn-block" href="alquiler.html">Explorar propiedades</a>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ===== COLECCIONES CURADAS ===== -->
+<section class="collections">
+  <div class="container">
+    <div class="section-heading center">
+      <p class="eyebrow">Explora por estilo</p>
+      <h2>Colecciones curadas</h2>
+      <p>Cada colección agrupa propiedades con un carácter propio, para que encuentres la casa que se ajusta a lo que buscas.</p>
+    </div>
+    <div class="collections-grid">
+      <div class="collection-card">
+        <div class="num">Frente al lago</div>
+        <h3>Waterfront</h3>
+        <p>Casas con muelle privado y acceso directo al agua, ideales para quienes no conciben unas vacaciones sin lago.</p>
+        <a href="alquiler.html">Ver propiedades →</a>
+      </div>
+      <div class="collection-card">
+        <div class="num">Para toda la familia</div>
+        <h3>Villas familiares</h3>
+        <p>Espacios amplios, zonas comunes y comodidades pensadas para grupos grandes y varias generaciones.</p>
+        <a href="alquiler.html">Ver propiedades →</a>
+      </div>
+      <div class="collection-card">
+        <div class="num">Inversión</div>
+        <h3>Ventas exclusivas</h3>
+        <p>Propiedades seleccionadas para compra directa, con alto potencial de valorización en la zona.</p>
+        <a href="venta.html">Ver propiedades →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="brand" style="color:#fff;">
+          <span class="brand-mark"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/></svg></span>
+          <span>LAGO MAR<br><small>PRESTIGE</small></span>
+        </div>
+        <p>Casas de lujo para alquiler y venta en Lago Mar El Peñón. Experiencias exclusivas frente al agua.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Explorar</h4>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="alquiler.html">Alquiler</a></li>
+          <li><a href="venta.html">Venta</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Colecciones</h4>
+        <ul>
+          <li><a href="alquiler.html">Frente al lago</a></li>
+          <li><a href="alquiler.html">Villas familiares</a></li>
+          <li><a href="venta.html">Ventas exclusivas</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contacto</h4>
+        <ul>
+          <li>WhatsApp: +57 300 123 4567</li>
+          <li>hola@lagomarprestige.com</li>
+          <li>Lago Mar El Peñón, Colombia</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Lago Mar Prestige. Todos los derechos reservados.</span>
+      <span>Proyecto académico de práctica</span>
+    </div>
+  </div>
+</footer>
+
+<a class="whatsapp-float" id="whatsapp-float" target="_blank" rel="noopener" href="#" aria-label="Escribir por WhatsApp">
+  <svg viewBox="0 0 32 32" fill="#fff"><path d="M16 3C9 3 3.3 8.6 3.3 15.5c0 2.4.7 4.7 1.9 6.7L3 29l7-2.1c1.9 1 4 1.6 6 1.6 7 0 12.7-5.6 12.7-12.5S23 3 16 3zm0 22.7c-1.9 0-3.7-.5-5.3-1.5l-.4-.2-4.2 1.2 1.2-4.1-.2-.4a10 10 0 0 1-1.6-5.4C5.5 9.7 10.2 5 16 5s10.5 4.7 10.5 10.5S21.8 25.7 16 25.7z"/><path d="M21.6 18.3c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 0 1-2.6-1.6 9.6 9.6 0 0 1-1.8-2.2c-.2-.3 0-.5.1-.7l.5-.5c.1-.2.2-.3.3-.5s0-.4 0-.5-.7-1.7-1-2.3-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3 2 3 4.7 4.2c.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.9-.8 2.2-1.5.3-.7.3-1.3.2-1.5z"/></svg>
+</a>
+
+<script src="js/properties.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contacto · Lago Mar Prestige</title>
+<meta name="description" content="Escríbenos para alquilar, comprar o publicar una propiedad en Lago Mar El Peñón.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="contacto">
+
+<header class="navbar">
+  <div class="container">
+    <a href="index.html" class="brand">
+      <span class="brand-mark"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/></svg></span>
+      <span>LAGO MAR<br><small>PRESTIGE</small></span>
+    </a>
+    <nav class="nav-links">
+      <a href="index.html">Inicio</a>
+      <a href="alquiler.html">Alquiler</a>
+      <a href="venta.html">Venta</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+    <div class="nav-right">
+      <span class="lang-switch">ES / EN</span>
+      <a class="btn btn-gold" href="contacto.html">Publicar propiedad</a>
+      <button class="nav-toggle" aria-label="Abrir menú"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<section class="page-header">
+  <div class="container">
+    <p class="eyebrow">Hablemos</p>
+    <h1>Contáctanos</h1>
+    <p>¿Buscas alquilar, comprar o publicar tu propiedad en Lago Mar El Peñón? Escríbenos y te contactamos por WhatsApp.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="contact-layout">
+      <form class="contact-form" id="contact-form">
+        <div class="form-row">
+          <div class="field">
+            <label for="cf-name">Nombre completo</label>
+            <input id="cf-name" type="text" required placeholder="Tu nombre">
+          </div>
+          <div class="field">
+            <label for="cf-phone">Teléfono</label>
+            <input id="cf-phone" type="tel" required placeholder="300 000 0000">
+          </div>
+        </div>
+        <div class="field">
+          <label for="cf-interest">Me interesa</label>
+          <select id="cf-interest">
+            <option value="Alquilar una casa">Alquilar una casa</option>
+            <option value="Comprar una casa">Comprar una casa</option>
+            <option value="Publicar mi propiedad">Publicar mi propiedad</option>
+            <option value="Otra consulta">Otra consulta</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="cf-message">Mensaje</label>
+          <textarea id="cf-message" required placeholder="Cuéntanos qué estás buscando: fechas, número de huéspedes, presupuesto..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-gold btn-block">Enviar por WhatsApp</button>
+        <p class="form-note">Al enviar, se abrirá WhatsApp con tu mensaje ya redactado para que solo tengas que confirmarlo.</p>
+        <div class="form-success" id="form-success"></div>
+      </form>
+
+      <aside class="contact-info">
+        <h3>Lago Mar Prestige</h3>
+        <p class="lead">Atención personalizada para cada huésped y comprador. Escríbenos por el medio que prefieras.</p>
+        <div class="contact-rows">
+          <div class="contact-row">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 5c0 8.3 6.7 15 15 15l3-4-6-3-2 2c-2.3-1.2-4.1-3-5.3-5.3l2-2-3-6z"/></svg>
+            <div><strong>WhatsApp / Teléfono</strong><span>+57 300 123 4567</span></div>
+          </div>
+          <div class="contact-row">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+            <div><strong>Correo</strong><span>hola@lagomarprestige.com</span></div>
+          </div>
+          <div class="contact-row">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 10c0 5.5-8 12-8 12s-8-6.5-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="2.6"/></svg>
+            <div><strong>Zona</strong><span>Lago Mar El Peñón, Colombia</span></div>
+          </div>
+          <div class="contact-row">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            <div><strong>Horario de atención</strong><span>Todos los días, 8:00 a.m. – 7:00 p.m.</span></div>
+          </div>
+        </div>
+        <div class="contact-map-note">📍 Aquí puedes incrustar más adelante un mapa de Google Maps con la ubicación exacta de la oficina o punto de encuentro.</div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="brand" style="color:#fff;">
+          <span class="brand-mark"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/></svg></span>
+          <span>LAGO MAR<br><small>PRESTIGE</small></span>
+        </div>
+        <p>Casas de lujo para alquiler y venta en Lago Mar El Peñón. Experiencias exclusivas frente al agua.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Explorar</h4>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="alquiler.html">Alquiler</a></li>
+          <li><a href="venta.html">Venta</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Colecciones</h4>
+        <ul>
+          <li><a href="alquiler.html">Frente al lago</a></li>
+          <li><a href="alquiler.html">Villas familiares</a></li>
+          <li><a href="venta.html">Ventas exclusivas</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contacto</h4>
+        <ul>
+          <li>WhatsApp: +57 300 123 4567</li>
+          <li>hola@lagomarprestige.com</li>
+          <li>Lago Mar El Peñón, Colombia</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Lago Mar Prestige. Todos los derechos reservados.</span>
+      <span>Proyecto académico de práctica</span>
+    </div>
+  </div>
+</footer>
+
+<a class="whatsapp-float" id="whatsapp-float" target="_blank" rel="noopener" href="#" aria-label="Escribir por WhatsApp">
+  <svg viewBox="0 0 32 32" fill="#fff"><path d="M16 3C9 3 3.3 8.6 3.3 15.5c0 2.4.7 4.7 1.9 6.7L3 29l7-2.1c1.9 1 4 1.6 6 1.6 7 0 12.7-5.6 12.7-12.5S23 3 16 3zm0 22.7c-1.9 0-3.7-.5-5.3-1.5l-.4-.2-4.2 1.2 1.2-4.1-.2-.4a10 10 0 0 1-1.6-5.4C5.5 9.7 10.2 5 16 5s10.5 4.7 10.5 10.5S21.8 25.7 16 25.7z"/><path d="M21.6 18.3c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 0 1-2.6-1.6 9.6 9.6 0 0 1-1.8-2.2c-.2-.3 0-.5.1-.7l.5-.5c.1-.2.2-.3.3-.5s0-.4 0-.5-.7-1.7-1-2.3-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3 2 3 4.7 4.2c.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.9-.8 2.2-1.5.3-.7.3-1.3.2-1.5z"/></svg>
+</a>
+
+<script src="js/properties.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Venta de casas de lujo · Lago Mar Prestige</title>
+<meta name="description" content="Casas de lujo en venta en Lago Mar El Peñón, frente al agua.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="venta">
+
+<header class="navbar">
+  <div class="container">
+    <a href="index.html" class="brand">
+      <span class="brand-mark"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/></svg></span>
+      <span>LAGO MAR<br><small>PRESTIGE</small></span>
+    </a>
+    <nav class="nav-links">
+      <a href="index.html">Inicio</a>
+      <a href="alquiler.html">Alquiler</a>
+      <a href="venta.html">Venta</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+    <div class="nav-right">
+      <span class="lang-switch">ES / EN</span>
+      <a class="btn btn-gold" href="contacto.html">Publicar propiedad</a>
+      <button class="nav-toggle" aria-label="Abrir menú"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<section class="page-header">
+  <div class="container">
+    <p class="eyebrow">Venta de propiedades</p>
+    <h1>Casas en venta en Lago Mar El Peñón</h1>
+    <p>Propiedades exclusivas disponibles para compra directa, con escrituración y acompañamiento legal incluido.</p>
+  </div>
+</section>
+
+<section class="section tight">
+  <div class="container">
+    <div class="filter-bar">
+      <div class="filter-field">
+        <label for="filter-search">Buscar</label>
+        <input id="filter-search" type="text" placeholder="Nombre o ubicación...">
+      </div>
+      <div class="filter-field">
+        <label for="filter-beds">Habitaciones mínimas</label>
+        <select id="filter-beds">
+          <option value="">Cualquiera</option>
+          <option value="2">2+</option>
+          <option value="3">3+</option>
+          <option value="4">4+</option>
+          <option value="5">5+</option>
+        </select>
+      </div>
+      <div class="filter-field">
+        <label for="filter-sort">Ordenar por</label>
+        <select id="filter-sort">
+          <option value="">Relevancia</option>
+          <option value="price-asc">Precio: menor a mayor</option>
+          <option value="price-desc">Precio: mayor a menor</option>
+        </select>
+      </div>
+      <div class="filter-field">
+        <label>&nbsp;</label>
+        <a href="contacto.html" class="btn btn-navy btn-block">Asesoría personalizada</a>
+      </div>
+    </div>
+
+    <div class="results-meta">
+      <span id="results-count">Cargando propiedades...</span>
+    </div>
+
+    <div class="property-grid" id="listing-grid"></div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="brand" style="color:#fff;">
+          <span class="brand-mark"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/></svg></span>
+          <span>LAGO MAR<br><small>PRESTIGE</small></span>
+        </div>
+        <p>Casas de lujo para alquiler y venta en Lago Mar El Peñón. Experiencias exclusivas frente al agua.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Explorar</h4>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="alquiler.html">Alquiler</a></li>
+          <li><a href="venta.html">Venta</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Colecciones</h4>
+        <ul>
+          <li><a href="alquiler.html">Frente al lago</a></li>
+          <li><a href="alquiler.html">Villas familiares</a></li>
+          <li><a href="venta.html">Ventas exclusivas</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contacto</h4>
+        <ul>
+          <li>WhatsApp: +57 300 123 4567</li>
+          <li>hola@lagomarprestige.com</li>
+          <li>Lago Mar El Peñón, Colombia</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Lago Mar Prestige. Todos los derechos reservados.</span>
+      <span>Proyecto académico de práctica</span>
+    </div>
+  </div>
+</footer>
+
+<a class="whatsapp-float" id="whatsapp-float" target="_blank" rel="noopener" href="#" aria-label="Escribir por WhatsApp">
+  <svg viewBox="0 0 32 32" fill="#fff"><path d="M16 3C9 3 3.3 8.6 3.3 15.5c0 2.4.7 4.7 1.9 6.7L3 29l7-2.1c1.9 1 4 1.6 6 1.6 7 0 12.7-5.6 12.7-12.5S23 3 16 3zm0 22.7c-1.9 0-3.7-.5-5.3-1.5l-.4-.2-4.2 1.2 1.2-4.1-.2-.4a10 10 0 0 1-1.6-5.4C5.5 9.7 10.2 5 16 5s10.5 4.7 10.5 10.5S21.8 25.7 16 25.7z"/><path d="M21.6 18.3c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 0 1-2.6-1.6 9.6 9.6 0 0 1-1.8-2.2c-.2-.3 0-.5.1-.7l.5-.5c.1-.2.2-.3.3-.5s0-.4 0-.5-.7-1.7-1-2.3-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3 2 3 4.7 4.2c.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.9-.8 2.2-1.5.3-.7.3-1.3.2-1.5z"/></svg>
+</a>
+
+<script src="js/properties.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
